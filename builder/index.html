@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Конструктор каркаса — СТАЛЬКОННЕКТОР</title>
+<meta name="description" content="Соберите план каркаса из профильной трубы, расставьте коннекторы, проверьте справочный расчёт и получите спецификацию с демонстрационной сметой.">
+<meta name="theme-color" content="#0f172a">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="СТАЛЬКОННЕКТОР">
+<meta property="og:title" content="Конструктор каркаса — СТАЛЬКОННЕКТОР">
+<meta property="og:description" content="План, узлы, спецификация и справочный расчёт нагрузок по СП.">
+<meta property="og:image" content="../og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="builder-page">
+<a class="skip-link" href="#builder">К конструктору</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="СТАЛЬКОННЕКТОР — на главную">
+      <span class="brand-mark" aria-hidden="true"></span>СТАЛЬ<span>КОННЕКТОР</span>
+    </a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="../catalog/index.html">Каталог</a>
+      <a href="../builder/index.html" aria-current="page">Конструктор</a>
+      <a href="../contacts/index.html">Контакты</a>
+    </nav>
+    <a class="head-contact" href="tel:+79853569989">+7 (985) 356-99-89</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="builder-intro">
+      <div>
+        <h1>Соберите каркас и проверьте узлы</h1>
+      </div>
+      <p>План, узлы, трубы и крепёж — в одном экране. Расчёт справочный, цены демонстрационные; итоговую стоимость подтверждаем по заявке.</p>
+    </div>
+
+    <section id="builder" class="builder" aria-label="Конструктор каркаса">
+      <h2 class="visually-hidden">Рабочая область конструктора</h2>
+      <div class="builder-left">
+        <div class="toolbar">
+          <div class="tb-row">
+            <label>Вариант
+              <select id="variantSel"></select>
+            </label>
+            <div class="sep" aria-hidden="true"></div>
+            <button class="mode-btn" data-mode="select" aria-pressed="true">Выбор</button>
+            <button class="mode-btn" data-mode="post" aria-pressed="false">Колонна</button>
+            <button class="mode-btn" data-mode="beam" aria-pressed="false">Балка</button>
+            <button class="mode-btn" data-mode="erase" aria-pressed="false">Удалить</button>
+            <div class="sep" aria-hidden="true"></div>
+            <button class="btn btn-sm btn-primary" id="btnTemplates" data-analytics-event="builder_templates">Шаблоны конструкций</button>
+            <button class="btn btn-sm" id="btnExample" data-analytics-event="builder_example">Пример 4×4</button>
+          </div>
+          <div class="tb-row">
+            <span class="view-label">Вид:</span>
+            <button class="view-btn active" data-view="plan" aria-pressed="true">План</button>
+            <button class="view-btn" data-view="front" aria-pressed="false">Фасад</button>
+            <button class="view-btn" data-view="section" aria-pressed="false">Разрез</button>
+            <div class="sep" aria-hidden="true"></div>
+            <label>Сетка
+              <select id="gridStep">
+                <option value="250">250 мм</option>
+                <option value="500">500 мм</option>
+                <option value="1000">1000 мм</option>
+              </select>
+            </label>
+            <label>Колонны, м
+              <input id="colHeight" type="number" min="1" max="12" step="0.5" style="width:64px">
+            </label>
+            <div class="sep" aria-hidden="true"></div>
+            <button class="btn btn-sm" id="btnUndo">Отменить</button>
+            <button class="btn btn-sm" id="btnClear">Очистить</button>
+            <div class="sep" aria-hidden="true"></div>
+            <button class="btn btn-sm" id="btnZoomIn" aria-label="Приблизить">+</button>
+            <button class="btn btn-sm" id="btnZoomOut" aria-label="Отдалить">−</button>
+            <button class="btn btn-sm" id="btnFit">По размеру</button>
+          </div>
+        </div>
+        <div id="hint" aria-live="polite"></div>
+        <svg id="canvas" role="group" aria-label="Поле построения плана каркаса" aria-describedby="canvasHint" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight Enter Space" tabindex="0"></svg>
+        <p id="canvasHint" class="visually-hidden">План каркаса. Выберите инструмент «Колонна» или «Балка» и укажите точки на поле. С клавиатуры: стрелки двигают курсор, Enter выполняет действие инструмента; режимы и виды переключаются кнопками.</p>
+        <p id="builderStatus" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
+      </div>
+
+      <aside class="spec-panel" aria-label="Спецификация и проверки">
+        <div class="sp-tabs" role="tablist" aria-label="Панели конструктора">
+          <button class="stab active" data-tab="spec" role="tab" id="tab-spec-btn" aria-selected="true" aria-controls="tab-spec" tabindex="0">Смета</button>
+          <button class="stab" data-tab="loads" role="tab" id="tab-loads-btn" aria-selected="false" aria-controls="tab-loads" tabindex="-1">Нагрузки</button>
+          <button class="stab" data-tab="advice" role="tab" id="tab-advice-btn" aria-selected="false" aria-controls="tab-advice" tabindex="-1">Монтаж</button>
+        </div>
+        <div id="tab-spec" class="stab-page active" role="tabpanel" aria-labelledby="tab-spec-btn">
+          <div id="specBody"></div>
+          <div class="spec-actions">
+            <button class="btn btn-sm" id="btnPrint">Печать / PDF</button>
+            <button class="btn btn-sm" id="btnCSV">Excel (CSV)</button>
+            <button class="btn btn-sm" id="btnCopy">Копировать</button>
+            <button class="btn btn-primary btn-sm" id="btnLead" data-analytics-event="builder_lead">Оставить заявку</button>
+          </div>
+          <p class="muted" style="margin-top:14px">Длина труб округляется вверх до 0,5 м. Проект сохраняется в браузере автоматически. В PDF входит расчёт нагрузок и рекомендации.</p>
+        </div>
+        <div id="tab-loads" class="stab-page" role="tabpanel" aria-labelledby="tab-loads-btn" hidden><div id="loadsBody"></div></div>
+        <div id="tab-advice" class="stab-page" role="tabpanel" aria-labelledby="tab-advice-btn" hidden><div id="adviceBody"></div></div>
+      </aside>
+    </section>
+
+    <div id="catalogBody" hidden></div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="../index.html" aria-label="СТАЛЬКОННЕКТОР — на главную">
+          <span class="brand-mark" aria-hidden="true"></span>СТАЛЬ<span>КОННЕКТОР</span>
+        </a>
+        <p class="foot-copy">Коннекторы для профильной трубы и конструктор каркаса. Производство: Цех лазерной резки, Голицыно.</p>
+      </div>
+      <div>
+        <p class="foot-label">Связь</p>
+        <a href="tel:+79853569989">+7 (985) 356-99-89</a>
+        <a href="mailto:ceh-lazer-rezka@yandex.ru">ceh-lazer-rezka@yandex.ru</a>
+        <span class="muted">Пн–Пт 09:00–18:00</span>
+      </div>
+      <div>
+        <p class="foot-label">Производство</p>
+        <address>Голицыно, Заводской проспект, 34, 143041</address>
+        <a href="https://ceh-lazer-rezka.ru/" target="_blank" rel="noopener">ceh-lazer-rezka.ru</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Цены в конструкторе демонстрационные.</span>
+      <a href="../privacy.html">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+
+<!-- шаблоны -->
+<div id="modalTpl" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="tplTitle">
+  <div class="modal modal-wide">
+    <h3 id="tplTitle">Шаблоны конструкций</h3>
+    <p class="muted">Выберите тип конструкции, задайте размеры — каркас, стропила и все узлы создадутся автоматически. Дальше конструкцию можно дорабатывать любыми инструментами.</p>
+    <form id="tplForm">
+      <div class="tpl-grid">
+        <div>
+          <label for="tplType">Тип конструкции</label>
+          <select id="tplType">
+            <option value="shed">Односкатный навес</option>
+            <option value="gable">Двускатный каркас</option>
+            <option value="flat">Плоский каркас (стеллаж / перекрытие)</option>
+          </select>
+          <p class="muted tpl-desc" id="tplDesc"></p>
+          <div class="tpl-fields">
+            <div><label for="tplL">Длина, м</label><input id="tplL" type="number" min="1" max="30" step="0.5" value="6"></div>
+            <div><label for="tplW">Ширина, м</label><input id="tplW" type="number" min="1" max="12" step="0.5" value="4"></div>
+            <div><label for="tplH">Высота стены h1, м</label><input id="tplH" type="number" min="1" max="8" step="0.25" value="2.5"></div>
+            <div><label for="tplA">Уклон кровли, °</label><input id="tplA" type="number" min="0" max="45" step="1" value="10"></div>
+            <div><label for="tplSr">Шаг стропил, м</label><input id="tplSr" type="number" min="0.5" max="3" step="0.25" value="1"></div>
+          </div>
+        </div>
+        <div class="tpl-right">
+          <svg id="tplPreview" viewBox="0 0 340 210" role="img" aria-label="Предпросмотр выбранного шаблона"></svg>
+          <div class="tpl-note muted">
+            Каркас собирается из коннекторов без сварки. После создания проверьте вкладку «Нагрузки» —
+            снеговой и ветровой районы по СП 20.13330, прочность и прогиб балок, анкеровка колонн.
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn" id="modalTplClose">Отмена</button>
+        <button type="submit" class="btn btn-primary">Создать конструкцию</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- заявка -->
+<div id="modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="leadTitle">
+  <div class="modal">
+    <h3 id="leadTitle">Оставить заявку</h3>
+    <p class="muted">Заявка сохранится в этом браузере. Если канал отправки не настроен, передайте её по телефону или e-mail со страницы контактов.</p>
+    <form id="leadForm">
+      <label for="leadName">Имя *</label>
+      <input id="leadName" required autocomplete="name" placeholder="Иван Петров">
+      <label for="leadPhone">Телефон *</label>
+      <input id="leadPhone" required type="tel" autocomplete="tel" placeholder="+7 900 000-00-00">
+      <label for="leadComment">Комментарий</label>
+      <textarea id="leadComment" placeholder="Например: нужен навес 6×4 м, монтаж своими силами"></textarea>
+      <label for="leadSpec">Спецификация (приложится к заявке)</label>
+      <textarea id="leadSpec" readonly></textarea>
+      <label class="consent"><input id="leadConsent" type="checkbox" required> Согласен на обработку персональных данных и принимаю <a href="../privacy.html" target="_blank" rel="noopener">политику конфиденциальности</a></label>
+      <div class="modal-actions">
+        <button type="button" class="btn" id="modalClose">Отмена</button>
+        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+<div id="printArea"></div>
+
+<script src="../data.js"></script>
+<script src="../app.js"></script>
+<script src="../ui.js"></script>
+</body>
+</html>
