@@ -18,7 +18,7 @@ const VARIANTS = [
       beam: { name: 'Труба профильная 100×50×4', w: 100, h: 50, t: 4, pricePerM: 1300 },
     },
     connectors: [
-      { art: 'К100-У',  type: 'уголок',     ways: 2, name: 'Уголок 90° (2 трубы + колонна)', price: 1900, boltCount: 4 },
+      { art: 'К100-У',  type: 'уголок',     ways: 2, name: 'Уголок 90° (два примыкания)', price: 1900, boltCount: 4 },
       { art: 'К100-Т',  type: 'тройник',    ways: 3, name: 'Тройник Т-образный (3 направления)', price: 2600, boltCount: 6 },
       { art: 'К100-К',  type: 'крестовина', ways: 4, name: 'Крестовина X (4 направления)', price: 3200, boltCount: 8 },
       { art: 'К100-Ф',  type: 'фланец',     ways: 1, name: 'Торцевой фланец (конец трубы / верх колонны)', price: 1200, boltCount: 4 },

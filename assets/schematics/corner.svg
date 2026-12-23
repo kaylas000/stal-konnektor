@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+<title id="title">Схема коннектора на два примыкания</title>
+<g fill="none" stroke="#181816" stroke-width="12" stroke-linecap="square">
+  <path d="M28 120h80"/><path d="M120 28v92"/>
+</g>
+<rect x="92" y="92" width="56" height="56" fill="#f4f5f3" stroke="#9b2424" stroke-width="4"/>
+<g fill="#f4f5f3" stroke="#181816" stroke-width="2"><circle cx="108" cy="108" r="5"/><circle cx="132" cy="108" r="5"/><circle cx="108" cy="132" r="5"/><circle cx="132" cy="132" r="5"/></g>
+<text x="120" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#5d5d57">2 примыкания · схема</text>
+</svg>
