@@ -1,4 +1,4 @@
-import{r as $x,g as jx,c as jE,R as rn,a as ZE,b as Xe,j as mt,u as Zx,C as Du,d as JE,o as KE,s as J_}from"./builder-app.js";/**
+import{r as $x,g as jx,c as jE,R as rn,a as ZE,b as Xe,j as mt,u as Zx,C as Du,d as JE,o as KE,s as J_}from"./builder-app-CU81lTas.js";/**
  * @license
  * Copyright 2010-2025 Three.js Authors
  * SPDX-License-Identifier: MIT
