@@ -1,17 +1,208 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0A131E" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=logo-20261225" />
-    <title>Конструктор-калькулятор построек на металлических коннекторах — СТАЛЬКОННЕКТОР</title>
-    <meta name="description" content="Соберите беседку, перголу, навес или террасу из бруса на металлических коннекторах: 3D-модель, автоподбор узлов, смета и карта раскроя." />
-    <script type="module" crossorigin src="./assets/index-ri1So2UC.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/three-C-a7W85Z.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-Dnl8reZE.css">
-  </head>
-  <body class="bg-ink text-slate-100 antialiased">
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Коннекторы для профильной трубы — болтовой каркас без сварки | СТАЛЬКОННЕКТОР</title>
+<meta name="description" content="Коннекторы для профильной трубы без сварки: уголок, тройник, крестовина, фланец. Расчёт каркаса: длины труб, крепёж и спецификация для заказа.">
+<meta name="theme-color" content="#0A131E">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="favicon.svg?v=logo-20261222f" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="СТАЛЬКОННЕКТОР">
+<meta property="og:title" content="Коннекторы для профильной трубы — каркас без сварки">
+<meta property="og:description" content="Подбор болтовых коннекторов по примыканиям и сечению трубы. Расчёт труб, крепежа и спецификации каркаса.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Коннекторы для профильной трубы — каркас без сварки">
+<meta name="twitter:description" content="Спецификация труб, коннекторов и крепежа для болтового каркаса без сварки.">
+<meta name="twitter:image" content="og-image.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="redesign.css">
+<link rel="stylesheet" href="theme.css?v=theme-20261222g">
+</head>
+<body>
+<a class="skip-link" href="#main">К содержанию</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="СТАЛЬКОННЕКТОР — на главную">
+      <span class="brand-mark" aria-hidden="true"></span>СТАЛЬ<span>КОННЕКТОР</span>
+    </a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="catalog/index.html">Каталог</a>
+      <a href="builder/index.html">Конструктор</a>
+      <a href="contacts/index.html">Контакты</a>
+    </nav>
+    <a class="head-contact" href="tel:+79853569989">+7 (985) 356-99-89</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero-room" aria-labelledby="wordmark">
+    <div class="wrap">
+      <figure class="hero-photo">
+        <img src="assets/node-base-1600.jpg" srcset="assets/node-base-800.jpg 800w, assets/node-base-1600.jpg 1600w, assets/node-base-2400.jpg 2400w" sizes="(max-width: 700px) 100vw, 1440px" alt="Крупный план стального болтового узла для профильной трубы" width="1600" height="900" fetchpriority="high">
+        <figcaption>Рендер узла. Подлинные артикулы, геометрия и фото изделия подтверждаются по чертежу производителя.</figcaption>
+      </figure>
+
+      <div class="hero-name">
+        <p class="hero-kicker">СТАЛЬКОННЕКТОР · болтовые узлы</p>
+        <h1 id="wordmark" class="wordmark">Коннекторы для профильной трубы — каркас без сварки</h1>
+        <p>Соединяйте трубы болтами и получайте спецификацию до заказа: длины труб, узел по числу примыканий и крепёж. Разборный каркас проще проверить и собрать на объекте.</p>
+      </div>
+
+      <div class="hero-ticket" role="group" aria-label="Наряд на узел">
+        <div><span>Сечение, пример</span><strong>100×100×4</strong></div>
+        <div><span>Примыкания</span><strong>3</strong></div>
+        <div><span>Узел, демо</span><strong>К100-Т</strong></div>
+        <div><span>Крепёж, пример</span><strong>М12×60</strong></div>
+      </div>
+      <p class="muted">Значения в карточке — демонстрационный пример узла.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="builder/index.html" data-analytics-event="cta_builder_hero">Рассчитать спецификацию</a>
+        <span>Расчёт справочный: цены и артикулы подтверждаются по заявке.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel-band" aria-label="Типы коннекторов по числу примыканий">
+    <article class="panel">
+      <img src="assets/node-flange-800.jpg" srcset="assets/node-flange-400.jpg 400w, assets/node-flange-800.jpg 800w, assets/node-flange-1600.jpg 1600w" sizes="(max-width: 700px) 100vw, 25vw" alt="Торцевой фланец на конце трубы" width="800" height="600" loading="lazy" decoding="async">
+      <h2>Фланец для профильной трубы</h2>
+      <p>Одно примыкание: торец трубы, верх колонны или опорное крепление. Пластина принимает болты и оставляет доступ к гайке при сборке.</p>
+      <span>К100-Ф</span>
+    </article>
+    <article class="panel">
+      <img src="assets/node-corner-800.jpg" srcset="assets/node-corner-400.jpg 400w, assets/node-corner-800.jpg 800w, assets/node-corner-1600.jpg 1600w" sizes="(max-width: 700px) 100vw, 25vw" alt="Угловой коннектор на два примыкания" width="800" height="600" loading="lazy" decoding="async">
+      <h2>Уголок для профильной трубы</h2>
+      <p>Два примыкания: угол рамы или поворот контура. Стяжка болтами не требует нагрева, а узел остаётся разборным.</p>
+      <span>К100-У</span>
+    </article>
+    <article class="panel panel--wide">
+      <img src="assets/node-tee-800.jpg" srcset="assets/node-tee-400.jpg 400w, assets/node-tee-800.jpg 800w, assets/node-tee-1600.jpg 1600w" sizes="(max-width: 700px) 100vw, 40vw" alt="Тройник на три примыкания" width="800" height="600" loading="lazy" decoding="async">
+      <h2>Тройник для профильной трубы</h2>
+      <p>Три примыкания: стойка с балкой или Т-образное соединение. Проверьте доступ к крепежу до установки соседних деталей.</p>
+      <span>К100-Т</span>
+    </article>
+    <article class="panel">
+      <img src="assets/node-cross-800.jpg" srcset="assets/node-cross-400.jpg 400w, assets/node-cross-800.jpg 800w, assets/node-cross-1600.jpg 1600w" sizes="(max-width: 700px) 100vw, 25vw" alt="Крестовина на четыре примыкания" width="800" height="600" loading="lazy" decoding="async">
+      <h2>Крестовина для профильной трубы</h2>
+      <p>Четыре и больше примыканий: пересечение или сложный узел. Такой коннектор проверяют по схеме и нагрузке до заказа.</p>
+      <span>К100-К</span>
+    </article>
+  </section>
+
+  <section class="flow-section" aria-labelledby="flow-title">
+    <div class="wrap flow-grid">
+      <div class="flow-copy">
+        <h2 id="flow-title">Расчёт болтового каркаса: от примыкания к спецификации</h2>
+        <p>Сначала считаются примыкания, затем выбирается коннектор и крепёж. Длины труб округляются вверх до 0,5 м, а результат попадает в общий список деталей. Схемы показывают принцип узла, а не фото конкретного артикула.</p>
+      </div>
+      <ol class="flow-steps">
+        <li><strong>Примыкания трубы</strong><p>Считается, сколько труб входит в узел и какой коннектор нужен.</p></li>
+        <li><strong>Болты и шайбы</strong><p>По типу коннектора считается крепёж; шайбы и гайки уточняются по комплектации.</p></li>
+        <li><strong>Спецификация каркаса</strong><p>Трубы, коннекторы, болты и итог собираются в один список.</p></li>
+      </ol>
+    </div>
+    <figure class="flow-stage wrap">
+      <img src="assets/schematics/corner.svg" alt="Схема двух примыканий к болтовому коннектору" width="240" height="240" loading="lazy" decoding="async">
+      <figcaption>Два направления трубы: уголок. На узел приходится комплект болтов по схеме детали.</figcaption>
+    </figure>
+  </section>
+
+  <section class="gallery-section" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <h2 id="gallery-title">Конструктор каркаса: узел, план и смета</h2>
+      <div class="gallery-grid">
+        <figure><img src="assets/node-corner-800.jpg" srcset="assets/node-corner-400.jpg 400w, assets/node-corner-800.jpg 800w, assets/node-corner-1600.jpg 1600w" sizes="(max-width: 700px) 100vw, 45vw" alt="Рендер углового узла" width="800" height="600" loading="lazy" decoding="async"><figcaption>Рендер узла, не фотография изделия.</figcaption></figure>
+        <figure><img src="assets/node-tee-800.jpg" srcset="assets/node-tee-400.jpg 400w, assets/node-tee-800.jpg 800w, assets/node-tee-1600.jpg 1600w" sizes="(max-width: 700px) 100vw, 45vw" alt="Рендер тройника" width="800" height="600" loading="lazy" decoding="async"><figcaption>Три примыкания — тройник. Такой выбор делает конструктор.</figcaption></figure>
+        <figure class="gallery-wide"><img src="assets/builder-shot.png" alt="Реальный экран конструктора Стальконнектора с планом, спецификацией и расчётом" width="2656" height="1562" loading="lazy" decoding="async"><figcaption>Реальный экран конструктора: план, спецификация и расчёт в одном месте.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement-section" aria-labelledby="statement-title">
+    <div class="wrap">
+      <h2 id="statement-title">Болтовой каркас без сварки: разборный и по спецификации</h2>
+      <p>Болтовые узлы сохраняют защитное покрытие трубы и не дают деформации от нагрева. Каркас можно разобрать, перевезти и заменить повреждённый элемент без резки. Конструктор считает детали, а производственные параметры сверяются по чертежу.</p>
+      <div class="facts">
+        <div><strong>0,5 м</strong><span>Длина труб округляется вверх до 0,5 м. Раскрой и зазоры по месту.</span></div>
+        <div><strong>1–4+</strong><span>Тип узла выбирается по числу примыканий; опорный фланец считается отдельно.</span></div>
+        <div><strong>На устройстве</strong><span>Проект сохраняется в браузере на вашем устройстве. Передача заявки зависит от настроенного канала.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="price-section" aria-labelledby="price-title">
+    <div class="wrap">
+      <h2 id="price-title">Спецификация каркаса: цена как строка сметы</h2>
+      <p>Ориентиры из конструктора помогают сравнить позиции до заказа. Итоговую стоимость, наличие и состав комплекта подтверждаем по заявке.</p>
+      <table class="price-menu">
+        <thead><tr><th scope="col">Позиция</th><th scope="col">Ед.</th><th scope="col">Ориентир, демо</th></tr></thead>
+        <tbody>
+          <tr><td>Труба профильная 100×100×4</td><td>м</td><td>2 100 ₽</td></tr>
+          <tr><td>Труба профильная 100×50×4</td><td>м</td><td>1 300 ₽</td></tr>
+          <tr><td>Уголок К100-У · 2 примыкания</td><td>шт</td><td>1 900 ₽</td></tr>
+          <tr><td>Тройник К100-Т · 3 примыкания</td><td>шт</td><td>2 600 ₽</td></tr>
+          <tr><td>Болт М12×60 с гайкой и шайбой</td><td>шт</td><td>45 ₽</td></tr>
+        </tbody>
+      </table>
+      <p class="muted">Все суммы и артикулы в таблице — демонстрационные ориентиры, не коммерческое предложение.</p>
+
+      <details class="faq-line"><summary>Как выбрать коннектор: уголок, тройник, крестовина или фланец</summary><p>Сначала посчитайте примыкания: уголок берут на два, тройник на три, крестовину на четыре, фланец на торец трубы. Колонна дополнительно получает опорный фланец. Сверьте наружный размер профиля и доступ к гайке, а точный артикул подтвердите по чертежу.</p></details>
+      <details class="faq-line"><summary>Коннекторы 60×60, 100×100 и 100×50: какая толщина стенки</summary><p>Готовые варианты рассчитаны под сечения 60×60×3, 100×100×4 и 100×50×4. Размер трубы сам по себе не определяет крепёж: сверьте, рассчитан ли коннектор на выбранную стенку. Другие сечения и допуски подтверждаются отдельно.</p></details>
+      <details class="faq-line"><summary>Что входит в комплект: болты, гайки и шайбы</summary><p>Конструктор считает коннекторы, трубы и болты по схеме узла. Гайки, шайбы, распорные втулки, анкеры и покрытие уточняются по комплектации производителя. Контроль затяжки и автоматическая смета не заменяют коммерческое предложение.</p></details>
+      <details class="faq-line"><summary>Что прислать для расчёта каркаса</summary><p>Габариты, высоту, тип конструкции, сечение трубы, регион и назначение. Добавьте схему или CSV/PDF из конструктора. Если размеров нет, опишите объект и что на нём нужно разместить.</p></details>
+      <details class="faq-line"><summary>Когда нужен инженер-конструктор для болтового каркаса</summary><p>Для жилых и общественных зданий, пролётов больше 6 м, нестандартных узлов и ответственных нагрузок. Снеговые и ветровые нагрузки считаются по СП 20.13330, но итоговую схему проверяет инженер. Расчёт на сайте справочный.</p></details>
+    </div>
+  </section>
+
+  <section class="cta-section" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Расчёт каркаса по вашим размерам</h2>
+      <p>По габаритам и сечению подготовим список труб, узлов и крепежа. Пришлите схему или опишите объект — коннекторы подберём по числу примыканий.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="mailto:ceh-lazer-rezka@yandex.ru?subject=%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%B0%D1%80%D0%BA%D0%B0%D1%81">Получить расчёт по размерам</a>
+        <a class="btn" href="tel:+79853569989">Обсудить по телефону</a>
+      </div>
+      <p class="cta-limits">Расчёт справочный. Для жилых и общественных зданий и пролётов больше 6 м нужен инженер-конструктор.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot quiet-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="СТАЛЬКОННЕКТОР — на главную">
+          <span class="brand-mark" aria-hidden="true"></span>СТАЛЬ<span>КОННЕКТОР</span>
+        </a>
+        <p class="foot-copy">Коннекторы для профильной трубы и конструктор каркаса. Производство: Цех лазерной резки, Голицыно.</p>
+      </div>
+      <div>
+        <p class="foot-label">Связь</p>
+        <a href="tel:+79853569989">+7 (985) 356-99-89</a>
+        <a href="mailto:ceh-lazer-rezka@yandex.ru">ceh-lazer-rezka@yandex.ru</a>
+        <span class="muted">Пн–Пт 09:00–18:00</span>
+      </div>
+      <div>
+        <p class="foot-label">Производство</p>
+        <address>Голицыно, Заводской проспект, 34, 143041</address>
+        <a href="https://ceh-lazer-rezka.ru/" target="_blank" rel="noopener">ceh-lazer-rezka.ru</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Цены на сайте демонстрационные.</span>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+
+<script src="ui.js?v=theme-20261222g"></script>
+</body>
 </html>

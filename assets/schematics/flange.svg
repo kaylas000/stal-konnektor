@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+<title id="title">Схема коннектора на одно примыкание</title>
+<g fill="none" stroke="#181816" stroke-width="12" stroke-linecap="square"><path d="M28 120h76"/></g>
+<rect x="104" y="72" width="14" height="96" fill="#181816"/>
+<rect x="118" y="52" width="44" height="136" fill="#f4f5f3" stroke="#9b2424" stroke-width="4"/>
+<g fill="#f4f5f3" stroke="#181816" stroke-width="2"><circle cx="132" cy="68" r="5"/><circle cx="146" cy="68" r="5"/><circle cx="132" cy="172" r="5"/><circle cx="146" cy="172" r="5"/></g>
+<text x="120" y="220" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#5d5d57">1 примыкание · схема</text>
+</svg>
